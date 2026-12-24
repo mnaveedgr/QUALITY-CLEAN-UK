@@ -23,34 +23,52 @@ export const BUSINESS_INFO = {
   region: 'Yorkshire and the North East',
 };
 
+const BASE_URL = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+
+const assetUrl = (filename: string) => `${BASE_URL}assets/aistudio/${filename}`;
+
 export const IMAGES = {
-  logo: '/assets/aistudio/Glossy_Quality_Clean_Shield_Logo_78b0cd00.png',
-  heroVanDales:
-    '/assets/aistudio/219406192_2793736137513726_2463135111178377902_n-1536x1152_d00ffdc5.jpg',
-  vanStoneHouseWide:
-    '/assets/aistudio/118304521_2546101585610517_2412357257636392900_n-pcl8mu09uw95cck2b40fv0mp07es16vide2arjjgqw_1753b8bd.jpg',
-  vanStoneHouseSquare:
-    '/assets/aistudio/118304521_2546101585610517_2412357257636392900_n-pcl8mu07f6pf1ix65fn0p2lzp7vx9gefsrvminmyrs_ecaa5278.jpg',
-  carpetWand: '/assets/aistudio/carpet-cleaning-1_fc1bf902.jpg',
-  endOfTenancyFloor: '/assets/aistudio/end-of-tenancy-cleaning_b29f2a2a.jpg',
-  rangeCookerClean:
-    '/assets/aistudio/110010762_3092034950911623_4736476801518530797_n-1024x767_dfd55a7d.jpg',
-  landingBefore:
-    '/assets/aistudio/86766380_2720920934689695_2554640577656258560_n-1024x1024_308e6d81.jpg',
-  landingAfter:
-    '/assets/aistudio/86484582_2720921051356350_592697030057394176_n-1024x1024_1a3df8fb.jpg',
-  stairsClean:
-    '/assets/aistudio/124131994_3402603759854739_7386076241578446931_n-767x1024_53c767ae.jpg',
-  loungeCarpetFireplace:
-    '/assets/aistudio/10989521_728373720611103_8102025084682219319_o-768x1024_7c7d0229.jpg',
-  loungeCarpetSofas:
-    '/assets/aistudio/46125913_1911405225641274_5530816574618861568_n-768x1024_8018d7c6.jpg',
-  doubleOvenBefore:
-    '/assets/aistudio/12402145_896451853803288_4391736413234664579_o-768x1024_53b893b9.jpg',
-  doubleOvenAfter:
-    '/assets/aistudio/88321343_2761843467264108_8709194778564100096_n-768x1024_00ef28e7.jpg',
-  singleOvenAfter:
-    '/assets/aistudio/123718772_3402605556521226_4967308848377429741_n-767x1024_fbc5cb2f.jpg',
+  logo: assetUrl('Glossy_Quality_Clean_Shield_Logo_78b0cd00.png'),
+  heroVanDales: assetUrl(
+    '219406192_2793736137513726_2463135111178377902_n-1536x1152_d00ffdc5.jpg'
+  ),
+  vanStoneHouseWide: assetUrl(
+    '118304521_2546101585610517_2412357257636392900_n-pcl8mu09uw95cck2b40fv0mp07es16vide2arjjgqw_1753b8bd.jpg'
+  ),
+  vanStoneHouseSquare: assetUrl(
+    '118304521_2546101585610517_2412357257636392900_n-pcl8mu07f6pf1ix65fn0p2lzp7vx9gefsrvminmyrs_ecaa5278.jpg'
+  ),
+  carpetWand: assetUrl('carpet-cleaning-1_fc1bf902.jpg'),
+  endOfTenancyFloor: assetUrl('end-of-tenancy-cleaning_b29f2a2a.jpg'),
+  rangeCookerClean: assetUrl(
+    '110010762_3092034950911623_4736476801518530797_n-1024x767_dfd55a7d.jpg'
+  ),
+  landingBefore: assetUrl(
+    '86766380_2720920934689695_2554640577656258560_n-1024x1024_308e6d81.jpg'
+  ),
+  landingAfter: assetUrl(
+    '86484582_2720921051356350_592697030057394176_n-1024x1024_1a3df8fb.jpg'
+  ),
+  stairsClean: assetUrl(
+    '124131994_3402603759854739_7386076241578446931_n-767x1024_53c767ae.jpg'
+  ),
+  loungeCarpetFireplace: assetUrl(
+    '10989521_728373720611103_8102025084682219319_o-768x1024_7c7d0229.jpg'
+  ),
+  loungeCarpetSofas: assetUrl(
+    '46125913_1911405225641274_5530816574618861568_n-768x1024_8018d7c6.jpg'
+  ),
+  doubleOvenBefore: assetUrl(
+    '12402145_896451853803288_4391736413234664579_o-768x1024_53b893b9.jpg'
+  ),
+  doubleOvenAfter: assetUrl(
+    '88321343_2761843467264108_8709194778564100096_n-768x1024_00ef28e7.jpg'
+  ),
+  singleOvenAfter: assetUrl(
+    '123718772_3402605556521226_4967308848377429741_n-767x1024_fbc5cb2f.jpg'
+  ),
 };
 
 export interface ServiceItem {
