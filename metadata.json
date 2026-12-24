@@ -1,0 +1,6 @@
+{
+  "name": "Quality Clean UK",
+  "description": "Modern website redesign for Quality Clean UK — Harrogate's trusted oven, carpet, upholstery, and end of tenancy cleaning specialists covering Yorkshire and the North East.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
