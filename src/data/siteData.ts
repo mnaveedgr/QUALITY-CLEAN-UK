@@ -23,9 +23,8 @@ export const BUSINESS_INFO = {
   region: 'Yorkshire and the North East',
 };
 
-const BASE_URL = import.meta.env.BASE_URL.endsWith('/')
-  ? import.meta.env.BASE_URL
-  : `${import.meta.env.BASE_URL}/`;
+const RAW_BASE = (import.meta.env?.BASE_URL ?? './') as string;
+const BASE_URL = RAW_BASE.endsWith('/') ? RAW_BASE : `${RAW_BASE}/`;
 
 const assetUrl = (filename: string) => `${BASE_URL}assets/aistudio/${filename}`;
 
